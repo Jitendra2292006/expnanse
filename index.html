@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPANSE TRACKER</title>
+    <style>  
+        body,html{
+            height: 100%;
+            width: 100%;
+        }
+        h2{
+            letter-spacing: 2px;
+            padding: 7px;
+            font-family: cursive;
+           color: bisque;
+            box-shadow: 0 6px 10px rgb(121, 112, 112);
+            border-radius: 30px;
+        }
+
+        body{
+            margin: 0%;
+      background: url('image/images_6.avif');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      text-align: center;
+      justify-content: center;
+      backdrop-filter: blur(2px);
+        }
+        .container{
+            padding: 8px;
+               background-color: transparent;
+            border-radius: 10px;
+            box-shadow: 0 6px 10px rgb(0, 0, 0);
+        }
+    form{
+        padding: 25px;
+            box-shadow: 0 1px 20px rgb(0, 0, 0);
+            border-radius: 10px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+    }
+    .change{
+    letter-spacing: 1px;
+        background: transparent;
+        color: azure !important;
+        padding: 10px;
+        border-radius: 5px;
+        box-shadow: 0 0 10px #5b5b5c;
+        cursor: pointer;
+        border: none;
+        background: url('image/images_6.avif');
+        
+    }
+    .change::placeholder{
+        color: white !important;
+    }
+    .yrr{
+        letter-spacing: 1px;
+        padding: 10px;
+        border: none;
+        border-radius: 50px;
+        font-family:cursive;
+        color: bisque;
+        background: url('image/images_4.avif');
+    }
+    .yrr:hover{
+  transform: scale(1.05);
+   box-shadow: 0 0 20px #73767d;
+   cursor: pointer;
+   background-color: rgb(193, 213, 183);
+    }
+    h3{
+        font-size: 22px;
+        color: rgb(255, 255, 255);
+        letter-spacing: 2px;
+    }
+    button{
+        letter-spacing: 1px;
+        padding: 10px;
+        border: none;
+        border-radius: 50px;
+        font-family:cursive;
+        color: bisque;
+        background: url('image/images_4.avif');
+}
+li {list-style-type: none;
+    letter-spacing: 2px;
+    font-size: 20px;
+    background:url(image/images_6.avif);
+    color: #e0e0e0;
+    padding: 8px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    
+}
+button:hover{
+  transform: scale(1.05);
+   box-shadow: 0 0 20px #73767d;
+   cursor: pointer;
+   background-color: rgb(193, 213, 183);
+}
+
+    </style>
+</head>
+
+
+<body>
+
+    <!--  -->
+    <div class="container">
+              <h2>Expense Tracker</h2>
+    <div class="contain">
+
+        <!--  -->
+<form id="expanse-form">
+              <input type="text"
+             title="Add Item" 
+             name="expanse"
+             placeholder="Expense Name"  
+             required class="change"id="expense-name">
+
+            <input type="number" 
+            title="Set Amount"
+            name="amount" 
+            id="expense-amount"
+            placeholder="Amount" 
+            required class="change">
+            <button  type="submit" class="yrr">ADD Expense</button>
+     
+</form>
+
+<!--  -->
+   <h2>Expense Records</h2>
+   <div id="expanse-list">
+    <!-- expanse will be dynamically added here -->
+   </div>
+
+
+<!--  -->
+   <div id="total">
+<h3>total:$<span id="total-amount">0.00</span></h3>
+   </div>
+              </div>    
+              </div>
+
+<script src="./script.js"></script>
+</body>
+</html>
